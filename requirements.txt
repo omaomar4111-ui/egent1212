@@ -1,0 +1,47 @@
+# ==============================================================================
+# EGENT – 2D Marketing Agency OS: Python Dependencies
+# ==============================================================================
+# Hybrid AI stack: Ollama (local, primary) + Gemini (free cloud, fallback)
+# ==============================================================================
+
+# ── Web framework ──────────────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# ── LangGraph – stateful multi-agent graph orchestration ───────────────
+langgraph==0.2.63
+langgraph-checkpoint==2.0.13
+langchain-core==0.3.32
+
+# ── Ollama – local LLM inference (primary, zero-cost) ──────────────────
+ollama==0.4.7
+langchain-ollama==0.2.3
+
+# ── Google Gemini – free-tier cloud fallback ───────────────────────────
+google-generativeai==0.8.4
+langchain-google-genai==2.0.11
+
+# ── OpenAI – premium LLM (optional, paid) ─────────────────────────────
+openai==1.61.1
+tiktoken==0.9.0
+
+# ── Supabase – PostgreSQL + real-time ──────────────────────────────────
+supabase==2.10.0
+
+# ── Validation & Config ───────────────────────────────────────────────
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# ── Async HTTP ─────────────────────────────────────────────────────────
+httpx==0.28.1
+
+# ── Utilities ──────────────────────────────────────────────────────────
+python-dateutil==2.9.0
+uuid6==2024.7.10
+
+# ==============================================================================
+# Development-only
+# ==============================================================================
+# pytest-asyncio==0.25.0
+# pytest==8.3.4

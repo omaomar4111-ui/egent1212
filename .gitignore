@@ -1,0 +1,102 @@
+# ==============================================================================
+# EGENT – 2D Marketing Agency OS: .gitignore
+# Hybrid stack: Next.js (Node/TypeScript) + FastAPI (Python/LangGraph)
+# ==============================================================================
+
+# ── Environment & Secrets (NEVER commit these) ───────────────────────────────
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+.env.test
+.env.*.local
+*.pem
+*.key
+*.cert
+
+# ── Node.js / Next.js ────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+.yarn/
+.yarn/install-state.gz
+.next/
+out/
+build/
+dist/
+.eslintcache
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Python Virtual Environments ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv.bak/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── IDE & Editors ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.settings/
+
+# ── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+.vercel
+.docker/
+docker-compose.override.yml
+
+# ── Testing / Coverage ───────────────────────────────────────────────────────
+coverage/
+.coverage
+htmlcov/
+/.nyc_output/
+coverage.*.json
+
+# ── Logs & Temp ──────────────────────────────────────────────────────────────
+logs/
+*.log
+tmp/
+temp/
+.tmp/
+
+# ── Project-specific ─────────────────────────────────────────────────────────
+scripts/*.log

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" fill="none">
+  <defs>
+    <linearGradient id="chromeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#ff0000"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <filter id="neonGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="chromeFilter">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feSpecularLighting in="blur" surfaceScale="5" specularConstant="0.8" specularExponent="20" result="spec">
+        <fePointLight x="200" y="50" z="200"/>
+      </feSpecularLighting>
+      <feComposite in="spec" in2="SourceAlpha" operator="in" result="specOut"/>
+      <feComposite in="SourceGraphic" in2="specOut" operator="arithmetic" k1="0" k2="1" k3="1" k4="0"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="120" rx="12" fill="url(#darkBg)"/>
+
+  <!-- Red accent line -->
+  <rect x="0" y="0" width="400" height="3" fill="url(#redGrad)"/>
+
+  <!-- Logo Icon: Stylized "2D" mark -->
+  <g transform="translate(20, 20)">
+    <!-- Hexagon background for "2" -->
+    <polygon points="40,0 80,0 100,25 80,50 40,50 20,25" fill="url(#redGrad)" filter="url(#neonGlow)" opacity="0.9"/>
+    <text x="40" y="37" font-family="'Courier New', monospace" font-size="32" font-weight="900" fill="#ffffff" text-anchor="middle">2</text>
+
+    <!-- Diamond background for "D" -->
+    <polygon points="140,25 160,0 180,25 160,50" fill="url(#chromeGrad)" opacity="0.3"/>
+    <rect x="125" y="5" width="30" height="40" rx="4" fill="url(#chromeGrad)" opacity="0.15"/>
+    <text x="138" y="37" font-family="'Courier New', monospace" font-size="32" font-weight="900" fill="url(#chromeGrad)" text-anchor="middle">D</text>
+  </g>
+
+  <!-- Brand Name -->
+  <text x="175" y="58" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="url(#chromeGrad)" letter-spacing="3">2D MARKETING</text>
+  <text x="175" y="82" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#ef4444" letter-spacing="6" filter="url(#neonGlow)">AGENCY</text>
+
+  <!-- Tagline -->
+  <text x="175" y="100" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="300" fill="#64748b" letter-spacing="2">AI-POWERED SALES OPERATING SYSTEM</text>
+
+  <!-- Bottom red accent -->
+  <rect x="0" y="117" width="400" height="3" fill="url(#redGrad)"/>
+</svg>
